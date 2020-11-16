@@ -23,4 +23,4 @@ To get started :
 
 For a clear walkthrough of how JSON features work , Give e peek at [Understanding JSON Features](https://github.com/Eniamza/Weird-Life/wiki/Understanding-JSON-Features)
 
-To add story to the index list. Head to 
+To add story to the index list. Head to [Adding story to Index](https://github.com/Eniamza/Weird-Life/wiki/Adding-a-story-to-Index)
