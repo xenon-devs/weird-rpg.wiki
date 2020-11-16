@@ -33,4 +33,4 @@ Now all we need is to *list* the yourstory
 
 And  Voila! you just listed your weird story for the weirdos to play .
 
-To run it locally and test before opening a PR [Pull Request] . Follow
+To run it locally and test before opening a PR [Pull Request] . Follow [Hosting the bot locally](https://github.com/Eniamza/Weird-Life/wiki/Hosting-it-locally)
