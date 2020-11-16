@@ -1,1 +1,1 @@
-[Invite the Bot](https://discord.com/api/oauth2/authorize?client_id=725722531918774284&permissions=0&scope=bot) , [Support Server](https://discord.gg/4NZqsUs)
+[Vote and Invite](https://top.gg/bot/725722531918774284) , [Support Server](https://discord.gg/4NZqsUs)
