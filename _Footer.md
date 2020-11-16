@@ -1,1 +1,1 @@
-[Vote and Invite](https://top.gg/bot/725722531918774284) , [Support Server](https://discord.gg/4NZqsUs)
+[Vote and Invite](https://top.gg/bot/725722531918774284) :heart:  [Support Server](https://discord.gg/4NZqsUs) :black_heart: [Donate](https://donatebot.io/checkout/674324110653784104?buyer=673058805910601728)
