@@ -20,3 +20,17 @@ The steps are :
 `const chatur = require('../../../stories/chatur.json');` <br>
 To this <br>
 `const chatur = require('../../../stories/yourstory.json');`
+
+Now all we need is to *list* the yourstory
+
+- Navigate to <br>
+`src/story/storyList.js`
+
+- Copy and paste the line <br>
+`require('./stories/chatur')`
+
+- Change `chatur` to `yourstory`
+
+And  Voila! you just listed your weird story for the weirdos to play .
+
+To run it locally and test before opening a PR [Pull Request] . Follow
